@@ -1,0 +1,9 @@
+parcel_id,destination,weight_kg,hours_in_hub
+P001,Chennai,1.2,5
+P002,Bengaluru,3.5,26
+P003,Hyderabad,0.8,12
+P004,Chennai,4.0,31
+P005,Bengaluru,2.2,8
+P006,Hyderabad,1.9,40
+P007,Chennai,0.6,3
+P008,Bengaluru,5.1,18
